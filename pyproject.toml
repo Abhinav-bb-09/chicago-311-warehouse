@@ -1,0 +1,31 @@
+[project]
+name = "chicago-311-warehouse"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Abhinav Sharma", email = "197485125+Abhinav-bb-09@users.noreply.github.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "dbt-core==1.12.8",
+    "dbt-duckdb==1.11.1",
+    "duckdb==2.0.1",
+    "numpy==2.5.5",
+    "pandas==3.1.2",
+    "pyarrow==26.0.1",
+    "requests==2.34.2",
+    "scikit-learn==1.9.1",
+]
+
+[project.scripts]
+chicago-311-warehouse = "chicago_311_warehouse:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest==9.2.0",
+]
