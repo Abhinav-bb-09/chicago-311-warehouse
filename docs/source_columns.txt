@@ -1,0 +1,49 @@
+# Field names for dataset v6vf-nfxy, from the portal's dataset metadata (api/views/v6vf-nfxy.json).
+# Saved 2026-12-06. Format: field name, then its type as the portal states it.
+# Check: 34 field names seen in the 2026-12-06 two-record API pull; not in this list: none.
+# A fresh one-record pull could not be made on 2026-12-06 (HTTP 503 or timeouts); repeat that check when the API answers.
+sr_number	text
+sr_type	text
+sr_short_code	text
+created_department	text
+owner_department	text
+status	text
+origin	text
+created_date	calendar_date
+last_modified_date	calendar_date
+closed_date	calendar_date
+street_address	text
+city	text
+state	text
+zip_code	text
+street_number	text
+street_direction	text
+street_name	text
+street_type	text
+duplicate	checkbox
+legacy_record	checkbox
+legacy_sr_number	text
+parent_sr_number	text
+community_area	number
+ward	number
+electrical_district	text
+electricity_grid	text
+police_sector	text
+police_district	text
+police_beat	text
+precinct	text
+sanitation_division_days	text
+created_hour	number
+created_day_of_week	number
+created_month	number
+x_coordinate	number
+y_coordinate	number
+latitude	number
+longitude	number
+location	location
+:@computed_region_rpca_8um6	number
+:@computed_region_vrxf_vc4k	number
+:@computed_region_6mkv_f3dw	number
+:@computed_region_bdys_3d7i	number
+:@computed_region_43wa_7qmu	number
+:@computed_region_du4m_ji7t	number

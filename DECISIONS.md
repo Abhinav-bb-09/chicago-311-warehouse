@@ -34,3 +34,20 @@ Retry the full count on 2026-12-07 at several times of day.
 ### Note for Phase 1
 
 The loader must retry on 503 with waits, load month by month, and be safe to re-run.
+
+## 2026-12-06 (late) — Addendum: more API results, and docs/source_columns.txt
+
+### Observations
+- Metadata endpoint (api/views/v6vf-nfxy.json), no token: HTTP 200 in 0.37s and in 0.36s (two calls).
+- Fetch of 1 record, no token: HTTP 503 in 0.26s and in 0.22s (two calls). Then 6 tries, 20s apart, no token: no response in 90s (000), 503, 503, 503, 000, 503. None succeeded.
+- This differs from the earlier tally in which the no-token one-day count succeeded 4 of 4 times. Cause still unknown.
+
+### source_columns.txt
+- Written from the portal's dataset metadata. 45 columns listed: 39 named fields plus 6 portal-generated region columns (names start with ":@computed_region_").
+- All 34 field names seen in the two-record pull are in the list.
+- Five listed fields were not in those two records: city, state, legacy_sr_number, electrical_district, sanitation_division_days. Not yet known whether they were empty in those rows or are not returned.
+- The ":@computed_region_" columns were also not in those records. Not yet known whether the API returns them.
+
+### Status
+- G0 check 6 remains OPEN (no full-dataset count has succeeded).
+- G0 check 7: file exists and covers all 34 fields seen; repeating the check against a fresh one-record pull is pending until the API answers.
